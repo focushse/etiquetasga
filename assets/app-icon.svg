@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Etiquetas SGA">
+  <rect width="256" height="256" rx="42" fill="#101820"/>
+  <path d="M35 186V70c0-15 12-27 27-27h132c15 0 27 12 27 27v116c0 15-12 27-27 27H62c-15 0-27-12-27-27Z" fill="#fff"/>
+  <path d="M35 80h186" stroke="#f4b000" stroke-width="18"/>
+  <path d="M76 137 128 85l52 52-52 52Z" fill="#fff" stroke="#d00000" stroke-width="10"/>
+  <path d="M126 104c-18 16-26 31-21 45 4 11 13 16 28 16 16-6 25-19 20-34-3-10-11-16-14-28-8 7-8 16-5 24-7-5-10-13-8-23Z" fill="#111"/>
+  <path d="M59 198h138" stroke="#101820" stroke-width="11" stroke-linecap="round"/>
+  <path d="M66 54h124" stroke="#101820" stroke-width="10" stroke-linecap="round"/>
+</svg>

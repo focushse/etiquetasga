@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="SGA explosivo">
+  <polygon points="60,4 116,60 60,116 4,60" fill="#fff" stroke="#d00000" stroke-width="8" stroke-linejoin="miter"/>
+  <path d="M60 28 66 48 86 39 73 57 94 62 72 68 84 88 64 77 58 99 52 76 31 88 44 68 22 62 45 56 33 38 53 48Z" fill="#111"/>
+  <circle cx="55" cy="58" r="8" fill="#fff"/>
+  <path d="M76 25 83 36M91 47l12-1M88 78l11 8M30 30l8 11M20 74l12-5" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+</svg>

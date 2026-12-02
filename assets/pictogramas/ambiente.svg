@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="SGA peligro ambiental">
+  <polygon points="60,4 116,60 60,116 4,60" fill="#fff" stroke="#d00000" stroke-width="8" stroke-linejoin="miter"/>
+  <path d="M25 84c17-10 36-11 58-2" stroke="#111" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M44 78c3-22 10-37 23-50M54 49c-10-8-20-7-28 2 9 5 18 5 28-2ZM62 43c12-4 21 0 28 10-12 3-21 0-28-10Z" stroke="#111" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M75 74c10-8 19-9 28-3-7 8-16 10-28 3Z" fill="#111"/>
+  <circle cx="91" cy="68" r="3" fill="#fff"/>
+  <path d="M76 74 65 80" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+</svg>

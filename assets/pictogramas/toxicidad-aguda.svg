@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="SGA toxicidad aguda">
+  <polygon points="60,4 116,60 60,116 4,60" fill="#fff" stroke="#d00000" stroke-width="8" stroke-linejoin="miter"/>
+  <circle cx="60" cy="48" r="19" fill="#111"/>
+  <circle cx="52" cy="45" r="4" fill="#fff"/>
+  <circle cx="68" cy="45" r="4" fill="#fff"/>
+  <path d="M54 59h12" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M39 81 81 58M39 58l42 23" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+  <path d="M42 89h36" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+</svg>

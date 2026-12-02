@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="SGA corrosion">
+  <polygon points="60,4 116,60 60,116 4,60" fill="#fff" stroke="#d00000" stroke-width="8" stroke-linejoin="miter"/>
+  <path d="M26 84h40" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M68 84h26" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M38 37 67 48M79 36 52 47" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <path d="M52 52c0 6-9 6-9 0 0-4 5-9 5-9s4 5 4 9ZM73 61c0 7-10 7-10 0 0-4 5-10 5-10s5 6 5 10ZM86 52c0 6-9 6-9 0 0-4 5-9 5-9s4 5 4 9Z" fill="#111"/>
+  <path d="M40 76l14-13M75 77l16-11" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="SGA gas a presion">
+  <polygon points="60,4 116,60 60,116 4,60" fill="#fff" stroke="#d00000" stroke-width="8" stroke-linejoin="miter"/>
+  <rect x="28" y="49" width="64" height="25" rx="12.5" fill="#111"/>
+  <rect x="22" y="54" width="12" height="15" rx="2" fill="#111"/>
+  <rect x="86" y="54" width="12" height="15" rx="2" fill="#111"/>
+  <path d="M38 79h44" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="SGA comburente">
+  <polygon points="60,4 116,60 60,116 4,60" fill="#fff" stroke="#d00000" stroke-width="8" stroke-linejoin="miter"/>
+  <circle cx="60" cy="76" r="18" fill="none" stroke="#111" stroke-width="8"/>
+  <path d="M60 62c13-6 19-18 12-32-7 8-8 14-7 22-7-5-10-13-8-23-15 15-18 27-9 39 3-4 7-6 12-6Z" fill="#111"/>
+</svg>

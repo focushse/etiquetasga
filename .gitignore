@@ -1,0 +1,17 @@
+# Código fuente editable sin ofuscar (nunca subir al repositorio público)
+src_dev/
+
+# Paquetes distribuibles locales y mapa inline temporal
+dist/
+assets-inline.js
+
+# Dependencias Node y temporales
+node_modules/
+package-lock.json
+__pycache__/
+.agents/
+.codex/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
